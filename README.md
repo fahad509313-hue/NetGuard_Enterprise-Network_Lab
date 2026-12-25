@@ -70,6 +70,3 @@ designed to accommodate 500 employees.
 Author
 Fahad Aljohani
 Cybersecurity Student
-
-Fahad Aljohani
-Cybersecurity Studen
